@@ -1,96 +1,236 @@
-<h1 align="center">Hi 👋, I'm Abhishek Kori</h1>
-<h3 align="center">AI/ML Engineer | LLM & SLM Specialist | Data Science & MLOps Enthusiast</h3>
-<h4 align="center">Passionate about building intelligent systems, from research to production</h4>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Abhishek%20Kori&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLM%20Systems%20%C2%B7%20Production%20RAG&descSize=20&descAlignY=58" alt="Abhishek Kori banner"/>
 
-<img align="right" width="420" height="320" alt="AI Engineer" src="https://github.com/user-attachments/assets/14fd8fe5-4105-4803-97c5-b6b99d904518" />
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=akorikk&label=Profile%20views&color=0e75b6&style=flat" alt="akorikk" /> 
-</p>
-
----
-
-### 🚀 About Me  
-I'm an **AI/ML Engineer** with expertise in building **Large & Small Language Models (LLMs/SLMs)** from scratch, developing **RAG systems**, and deploying scalable solutions with **MLOps pipelines** and many more. 
-- 🔭 I specialize in **building LLMs & SLMs from scratch**  
-- 🧠 Experienced in **Machine Learning, Deep Learning, and NLP**  
-- ⚡ Skilled in **RAG systems, Hugging Face, and scalable MLOps**  
-- 🔄 Automating workflows with **n8n & CI/CD pipelines**
-- 👯 Open to **collaborating with AI research teams and enterprise AI projects**   
-- 📫 Reach me at: **abhishekkori601@gmail.com**
-
----
-
-### 🔗 Connect with Me  
-<p align="left">
-  <a href="https://linkedin.com/in/abhishek-kori1" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhishek-kori1" height="30" width="40" />
-  </a>
-  <a href="https://medium.com/@code2ai" target="blank">
-    <img align="center" src="https://github.com/user-attachments/assets/ea10d954-b76b-4791-b86c-9714719bd657" alt="code2ai" height="40" width="40" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+agentic+AI+systems+that+ship+to+production;Multi-agent+orchestration+with+LangGraph+%2B+MCP;Agentic+RAG+%7C+LoRA+Fine-Tuning+%7C+DeepEval+quality+gates;60%2B+clients+%C2%B7+Healthcare+%C2%B7+Energy+%C2%B7+Retail+%C2%B7+EdTech" alt="Typing animation"/>
   </a>
 </p>
 
----
-
-### 🛠️ Skills & Tools  
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/a5b3a1ad-eca3-4a62-96c3-7134b46decf1" alt="pinecone" width="40" height=""40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="50" height="40"/> 
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" alt="chatgpt" width="40" height="40"/>
-  <img src="https://github.com/user-attachments/assets/b3c11a34-7c14-48f5-b0ab-da4beac14203" alt="google gemma" width="40" height="40"/>
-  <img src="https://github.com/user-attachments/assets/b0ebbe66-3781-4257-bdbd-22ae4479904f" alt="llama" width="40" height="40"/> 
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/fc6e8b31-3162-4b10-a890-a440626523a9" alt="spacy" width="50" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/a67f8f4f-4674-4831-a6e0-0fca74150d4c" alt="mlflow" width="50" height="40" />
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/> 
-  <img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" alt="n8n" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/a6904259-2161-4006-a472-6207bfd860f5" alt="lang chain"wight="40" height="40" />
-  <img src="https://colab.research.google.com/img/colab_favicon_256px.png" alt="google-colab" width="40" height="40"/>
-  <img src="https://github.com/user-attachments/assets/01ad886f-fb16-4a8c-96a9-b0e97b8d578e" alt="jupyter notebook"wight="40"height="40"/>
-
-
-
+<p align="center">
+  <a href="https://linkedin.com/in/abhishek-kori1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@code2ai"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="mailto:abhishekkori601@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=akorikk&label=Profile%20views&color=38bdf8&style=for-the-badge" alt="Profile views"/>
 </p>
 
-### 
-
-📂 Featured Projects  
-- **📝 Explainable Multimodal Document Intelligence**  
-  <sub>LLM + RAG pipeline for extracting insights from PDFs, contracts & enterprise data with explainability layer.</sub>  
-
-- **⚡ Small Language Model (SLM) from Scratch**  
-  <sub>Custom 50M param transformer trained on domain-specific corpus, optimized with PEFT techniques.</sub>  
-
-- **🔄 MLOps Automation with n8n**  
-  <sub>End-to-end ML pipelines with retraining & monitoring using Docker, Kubernetes, Jenkins & n8n workflows.</sub>
-
-- **📊 Data Science for Business Insights**  
-  Built predictive & exploratory models on real-world datasets (sales, finance, healthcare) using  
-  Pandas, Scikit-learn, Seaborn, and MLflow for experiment tracking.   
-
----
-
-### 📊 GitHub Stats  
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akorikk&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-3%2B_years_production-2ea44f?style=flat-square" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Clients-60%2B-0e75b6?style=flat-square" alt="Clients"/>
+  <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_RAG-6e40c9?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Open_to-Europe_%2F_Remote-d29922?style=flat-square" alt="Open to"/>
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=akorikk&show_icons=true&locale=en" alt="GitHub Stats" />
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<h2 align="center">👨‍💻 About</h2>
+
+I build **production-grade agentic AI systems** for enterprises: agents that plan, retrieve, call tools, and are **measured, observable and safe** before they reach users. Over 3+ years as an independent AI/ML consultant I have shipped LLM and RAG solutions for **60+ clients** across healthcare, education, oil & gas, retail and startups.
+
+```python
+class AbhishekKori:
+    role        = "Senior AI Engineer"
+    based_in    = "Mumbai, India  |  open to Europe / remote"
+    specialises = ["Agentic AI", "Multi-Agent Systems", "Agentic RAG", "LLM Fine-Tuning"]
+    ships_with  = ["LangGraph", "MCP", "FastAPI", "Docker", "MLflow", "CI/CD"]
+    quality     = ["DeepEval", "RAG evals", "LLM-as-Judge", "Guardrails"]
+    cares_about = ["Reliability", "Evaluation-first", "Sovereign & compliant AI"]
+
+    def mission(self):
+        return "Make AI systems that work in production, not just in demos."
+```
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<h2 align="center">🧰 Tech Stack</h2>
+
+<table>
+<tr>
+<td width="200"><b>🤖 Agentic AI</b></td>
+<td>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Multi--Agent-6e40c9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic_RAG-0e75b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tool_Calling-2ea44f?style=for-the-badge"/>
+</td>
+</tr>
+<tr>
+<td><b>🧪 Evaluation</b></td>
+<td>
+<img src="https://img.shields.io/badge/DeepEval-6e40c9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG_Evals-0e75b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM--as--Judge-d29922?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Guardrails-cf222e?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>🧠 LLMs & Training</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LoRA_/_QLoRA-0e75b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PEFT-6e40c9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemma-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>🔎 Retrieval</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hybrid_Search-0e75b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Reranking-2ea44f?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embeddings-6e40c9?style=for-the-badge"/>
+</td>
+</tr>
+<tr>
+<td><b>⚙️ Backend & MLOps</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>📊 Data Science</b></td>
+<td>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</td>
+</tr>
+</table>
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<h2 align="center">🎯 What I Deliver</h2>
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>🔍</h3><b>Discover</b><br/><sub>Map the business problem, data, risks and success metrics before writing code</sub></td>
+<td align="center" width="25%"><h3>🛠️</h3><b>Build</b><br/><sub>Agentic and RAG architectures, fine-tuned models, clean FastAPI services</sub></td>
+<td align="center" width="25%"><h3>🧪</h3><b>Evaluate</b><br/><sub>DeepEval suites, hallucination and grounding checks, regression gates in CI</sub></td>
+<td align="center" width="25%"><h3>🚀</h3><b>Deploy and Monitor</b><br/><sub>Docker, CI/CD, MLflow tracking, cost, latency and quality monitoring</sub></td>
+</tr>
+</table>
+
+<br/>
+
+<h3 align="center">🏭 Industries Served</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🏥_Healthcare-0e75b6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🎓_Education-6e40c9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🛢️_Oil_%26_Gas-d29922?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🛒_Retail-2ea44f?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🚀_Startups-cf222e?style=for-the-badge"/>
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akorikk&" alt="GitHub Streak" />
+<h3 align="center">🧭 Currently Focused On</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Agentic_RAG-in_production-38bdf8?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/MCP_tool_integrations-exploring-a78bfa?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Sovereign_EU_AI-building-4ade80?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/LLM_evaluation-DeepEval-f59e0b?style=flat-square&labelColor=0d1117"/>
 </p>
 
----
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
 
-<h3 align="center">💡 Always exploring how AI can solve real-world enterprise problems</h3>
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 Sovereign Multi-Lingual Enterprise RAG
+Multilingual RAG with **LoRA domain adaptation**, built around EU data-sovereignty and compliance requirements.
+<br/><sub><code>RAG</code> · <code>LoRA</code> · <code>FastAPI</code> · <code>Docker</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤝 Agentic RAG & Multi-Agent Orchestration
+Planner, retriever and tool agents coordinated with **LangGraph**, tools exposed through **MCP**, with human-in-the-loop checkpoints.
+<br/><sub><code>LangGraph</code> · <code>MCP</code> · <code>Pinecone</code></sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🧪 LLM Evaluation Pipeline
+Automated **DeepEval** suites measuring faithfulness, relevancy, context precision and hallucination, enforced as a **CI quality gate**.
+<br/><sub><code>DeepEval</code> · <code>MLflow</code> · <code>CI/CD</code></sub>
+
+</td>
+<td valign="top">
+
+### 📝 Explainable Multimodal Document Intelligence
+Insight extraction from PDFs, contracts and enterprise data, with an explainability layer tracing answers to source passages.
+<br/><sub><code>LLM</code> · <code>RAG</code> · <code>Python</code></sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### ⚡ Small Language Model from Scratch
+Custom **50M-parameter** transformer trained on a domain corpus and optimised with PEFT.
+<br/><sub><code>PyTorch</code> · <code>PEFT</code></sub>
+
+</td>
+<td valign="top">
+
+### 🔄 MLOps Automation
+End-to-end pipelines with automated retraining and monitoring.
+<br/><sub><code>Docker</code> · <code>Kubernetes</code> · <code>Jenkins</code> · <code>n8n</code></sub>
+
+</td>
+</tr>
+</table>
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<h2 align="center">📐 Engineering Principles</h2>
+
+| | Principle |
+|---|---|
+| 🧪 | **Evaluate before you ship.** No agent or RAG change merges without a passing regression suite. |
+| 🔎 | **Retrieval beats model size.** Most RAG failures are retrieval failures. |
+| 🛡️ | **Constrain your agents.** Bounded tools, explicit state and fallbacks keep autonomy safe. |
+| 📈 | **Observability is a feature.** Trace every step; track cost, latency and quality. |
+| 🇪🇺 | **Design for compliance.** Data residency, privacy and auditability from day one. |
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=akorikk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akorikk&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akorikk&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
+</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akorikk&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
+</p>
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
+
+<p align="center">
+  <b>Let's build something that works in production.</b><br/>
+  <a href="mailto:abhishekkori601@gmail.com">abhishekkori601@gmail.com</a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
