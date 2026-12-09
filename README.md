@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Experience-3%2B_years_production-2ea44f?style=flat-square" alt="Experience"/>
   <img src="https://img.shields.io/badge/Clients-60%2B-0e75b6?style=flat-square" alt="Clients"/>
   <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_RAG-6e40c9?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Open_to-Europe_%2F_Remote-d29922?style=flat-square" alt="Open to"/>
+  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%2F_Onsite-d29922?style=flat-square" alt="Open to work"/>
 </p>
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3" alt=""/>
@@ -29,7 +29,7 @@ I build **production-grade agentic AI systems** for enterprises: agents that pla
 ```python
 class AbhishekKori:
     role        = "Senior AI Engineer"
-    based_in    = "Mumbai, India  |  open to Europe / remote"
+    open_to     = "Remote or Onsite"
     specialises = ["Agentic AI", "Multi-Agent Systems", "Agentic RAG", "LLM Fine-Tuning"]
     ships_with  = ["LangGraph", "MCP", "FastAPI", "Docker", "MLflow", "CI/CD"]
     quality     = ["DeepEval", "RAG evals", "LLM-as-Judge", "Guardrails"]
